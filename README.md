@@ -96,4 +96,4 @@ should listen to, default is 8080.
 ## Acknowledgements
 
 This library was funded by the following project :
-[Handling heterogeneous Imaging and signal data for analysing the Neurodevelopmental Trajectories of premature newborns (HINT) ANR project (ANR-22-CE45-0034)](https://anr-hint.pages.in2p3.fr/)
+[Handling heterogeneous Imaging and signal data for analysing the Neurodevelopmental Trajectories of premature newborns (HINT) ANR project (ANR-22-CE45-0034)](https://doi.org/10.67599/ANR-22-CE45-0034)
